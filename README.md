@@ -1,4 +1,6 @@
 # MiniMax-H3-AirStudio
+https://github.com/liangj823/MiniMax-H3-AirStudio/releases
+
 ## 介面預覽
 
 以下畫面使用空白示範資料。
